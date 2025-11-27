@@ -1,0 +1,19 @@
+# Ignore big binary files
+*.bin
+*.hdf5
+*.df5
+*.h5w
+
+# Ignore folders with raw data
+runs_nov25/
+test_data/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Jupyter autosaves
+.ipynb_checkpoints/
+
+# MacOS junk
+.DS_Store
